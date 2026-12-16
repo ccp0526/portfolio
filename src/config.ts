@@ -18,7 +18,7 @@ export const siteConfig = {
       description:
         "A 3D first-person puzzle game built in Unreal Engine 5 featuring a seamless 'Parallel World Switching' mechanic. The gameplay integrates a psychological dissociation narrative, allowing players to switch between two characters to solve puzzles. It Just won the 2nd Runner up in Siggraph Asia 2026 Extra Credit Awards!!",
       link: "https://youtu.be/L3nCsfKC0Ps?si=hrMgpJLlYm0imbVp",
-      skills: ["Unreal Engine 5", "Blueprints", "OOP" "Award Winning"],
+      skills: ["Unreal Engine 5", "Blueprints", "OOP", "Award Winning"],
     },
     {
       name: "DiceGeon",
