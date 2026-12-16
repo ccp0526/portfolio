@@ -16,9 +16,24 @@ export const siteConfig = {
     {
       name: "Unisonce",
       description:
-        "A 3D first-person puzzle game built in Unreal Engine 5 featuring a seamless 'Parallel World Switching' mechanic. The gameplay integrates a psychological dissociation narrative, allowing players to switch between two character to solve puzzles.",
-      link: "https://youtu.be/Lv_cKilKFKE",
-      skills: ["Unreal Engine 5", "Blueprints", "OOP", "Demo Video Comming Soon"],
+        "A 3D first-person puzzle game built in Unreal Engine 5 featuring a seamless 'Parallel World Switching' mechanic. The gameplay integrates a psychological dissociation narrative, allowing players to switch between two character to solve puzzles.
+        It Just won the 2nd Runner up un Siggraph Asia 2026 Extra Credit Awards!!",
+      link: "https://youtu.be/L3nCsfKC0Ps?si=hrMgpJLlYm0imbVp",
+      skills: ["Unreal Engine 5", "Blueprints", "OOP"],
+    },
+    {
+      name: "DiceGeon",
+      description:
+        "A first-person procedural dungeon extraction ARPG built in Unreal Engine 5, featuring a modular fragment-based inventory system, dynamic item rarity and stat scaling, extraction gameplay and special dice toss mechanic.",
+      link: "",
+      skills: ["Unreal Engine 5", "Blueprints", "C++", "Demo Video Comming Soon"],
+    },
+    {
+      name: "Sword Soul",
+      description:
+        "A 2D top-down survival roguelite in Unreal Engine 5 blending movement-as-attack slingshot combat with bullet-time aiming. It features precise wall-ricochet physics and a dynamic roguelite growth system.",
+      link: "https://youtu.be/wmmlVxXY7qc?si=HsAidkWHcP1LQNQz",
+      skills: ["Unreal Engine 5", "Game Physics", "State Machine"],
     },
     {
       name: "Shadow Chase",
@@ -27,22 +42,16 @@ export const siteConfig = {
       link: "https://youtu.be/324FBbhwtuI",
       skills: ["Unity", "C#", "A* Pathfinding", "FSM Machine"],
     },
-    {
-      name: "Sword Soul",
-      description:
-        "A 2D top-down survival roguelite in Unreal Engine 5 blending movement-as-attack slingshot combat with bullet-time aiming. It features precise wall-ricochet physics and a dynamic roguelite growth system.",
-      link: "https://youtu.be/RSUN8X4Gc-Y",
-      skills: ["Unreal Engine 5", "Game Physics", "State Machine"],
-    },
+
   ],
   experience: [
     {
-      company: "Prisma Technology",
-      title: "Website Developer Intern",
-      dateRange: "Jul 2023 - Oct 2023",
+      company: "EFXCO Sdn Bhd",
+      title: "Game Programmer Intern",
+      dateRange: "Aug 2026 - Oct 2026",
       bullets: [
-        "Developed robust E-commerce platforms utilizing the Laravel framework, focusing on secure backend logic and scalable MVC architecture.",
-        "Built, deployed, and maintained various customized client websites using WordPress, acquiring practical experience in professional project lifecycles."
+        "Focusing on develope gameplay systems, procedural dungeon mechanics, and data-driven inventory system in Unreal Engine 5.",
+        "Collaborated with an artist to integrate assets and optimize runtime performance."
       ],
     },
     {
@@ -52,6 +61,15 @@ export const siteConfig = {
       bullets: [
         "Directed a development team to deliver comprehensive frontend solutions, managing project timelines and ensuring strict task delegation.",
         "Implemented AJAX for asynchronous API calls, ensuring highly efficient data synchronization and dynamic content management without page reloads."
+      ],
+    },
+    {
+      company: "Prisma Technology",
+      title: "Website Developer Intern",
+      dateRange: "Jul 2023 - Oct 2023",
+      bullets: [
+        "Developed robust E-commerce platforms utilizing the Laravel framework, focusing on secure backend logic and scalable MVC architecture.",
+        "Built, deployed, and maintained various customized client websites using WordPress, acquiring practical experience in professional project lifecycles."
       ],
     },
   ],
