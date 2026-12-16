@@ -16,17 +16,16 @@ export const siteConfig = {
     {
       name: "Unisonce",
       description:
-        "A 3D first-person puzzle game built in Unreal Engine 5 featuring a seamless 'Parallel World Switching' mechanic. The gameplay integrates a psychological dissociation narrative, allowing players to switch between two character to solve puzzles.
-        It Just won the 2nd Runner up un Siggraph Asia 2026 Extra Credit Awards!!",
+        "A 3D first-person puzzle game built in Unreal Engine 5 featuring a seamless 'Parallel World Switching' mechanic. The gameplay integrates a psychological dissociation narrative, allowing players to switch between two characters to solve puzzles. It Just won the 2nd Runner up in Siggraph Asia 2026 Extra Credit Awards!!",
       link: "https://youtu.be/L3nCsfKC0Ps?si=hrMgpJLlYm0imbVp",
-      skills: ["Unreal Engine 5", "Blueprints", "OOP"],
+      skills: ["Unreal Engine 5", "Blueprints", "OOP" "Award Winning"],
     },
     {
       name: "DiceGeon",
       description:
         "A first-person procedural dungeon extraction ARPG built in Unreal Engine 5, featuring a modular fragment-based inventory system, dynamic item rarity and stat scaling, extraction gameplay and special dice toss mechanic.",
       link: "",
-      skills: ["Unreal Engine 5", "Blueprints", "C++", "Demo Video Comming Soon"],
+      skills: ["Unreal Engine 5", "Blueprints", "C++", "Demo Video Coming Soon"],
     },
     {
       name: "Sword Soul",
@@ -76,7 +75,7 @@ export const siteConfig = {
   education: [
     {
       school: "Multimedia University (MMU) Cyberjaya",
-      degree: "Bachelor in Conputer Science (Game Development)",
+      degree: "Bachelor in Computer Science (Game Development)",
       dateRange: "Jul 2024 - Jul 2026",
       achievements: [
        "CGPA: 3.81/4.00 | Consecutive Dean's List Holder",
